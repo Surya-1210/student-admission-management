@@ -36,12 +36,10 @@ Demo: Admin > "Load 60 demo applicants" -> Officer > "Run allotment round" -> ea
       </a>
     </td>
   </tr>
-  <tr>
     <td align="center">
       <a href="https://github.com/Surya-1210">
         <img src="https://avatars.githubusercontent.com/u/174803690?v=4" width="100" height="100" alt="Surya"/><br />
         <sub><b>surya-vec12</b></sub>
       </a>
     </td>
-  </tr>
 </table>

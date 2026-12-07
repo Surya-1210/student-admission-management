@@ -36,9 +36,6 @@ Demo: Admin > "Load 60 demo applicants" -> Officer > "Run allotment round" -> ea
       </a>
     </td>
   </tr>
-</table>
-
-<table>
   <tr>
     <td align="center">
       <a href="https://github.com/Surya-1210">
